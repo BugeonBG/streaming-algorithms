@@ -11,7 +11,7 @@ MovieLens 1M 평점 스트림(1,000,209건)에서 세 가지 스트리밍 알고
 |---|---|---|---|
 | Bloom Filter | (user, movie) 쌍 포함 여부 | set | bits per item, 해시 개수 k |
 | Count-Min Sketch | 영화별 평점 수 | dict | width, depth |
-| Reservoir Sampling (Algorithm R, L) | 균등 표본으로 평균 평점·평점 분포 추정 | 전체 데이터 통계 | sample size k |
+| Reservoir Sampling | 균등 표본으로 평균 평점·평점 분포 추정 | 전체 데이터 통계 | sample size k |
 
 ## 사용 라이브러리
-numpy, pandas, matplotlib, scipy, hashlib (해시 계산용), tracemalloc (메모리 측정)
+numpy, pandas, matplotlib, hashlib (해시 계산용), tracemalloc (메모리 측정)
